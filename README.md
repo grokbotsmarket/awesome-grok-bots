@@ -4,20 +4,20 @@ Ready-made Grok Bots grouped by what they do, each with its official Add to Grok
 
 [![Grok Bot showcase wall](assets/mosaic.webp)](https://grokbotsmarket.com/?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots)
 
-**316 bots · 79 with real runs · 59 showcases · updated 2026-12-01**
+**326 bots · 79 with real runs · 59 showcases · updated 2026-12-02**
 
 ## Contents
 
 - [Grok Bots for Coding](#coding) (27)
-- [Grok Bots for Content Writing](#content-writing) (57)
-- [Grok Bots for Daily Briefing](#daily-briefing) (31)
+- [Grok Bots for Content Writing](#content-writing) (59)
+- [Grok Bots for Daily Briefing](#daily-briefing) (33)
 - [Grok Bots for Inbox Triage](#inbox-triage) (8)
-- [Grok Bots for News Monitoring](#news-monitoring) (20)
+- [Grok Bots for News Monitoring](#news-monitoring) (23)
 - [Grok Bots for Personal Finance](#personal-finance) (44)
-- [Grok Bots for Research](#research) (136)
-- [Grok Bots for Sales Outreach](#sales-outreach) (9)
-- [Grok Bots for Scheduling](#scheduling) (50)
-- [Grok Bots for Social Media](#social-media) (52)
+- [Grok Bots for Research](#research) (144)
+- [Grok Bots for Sales Outreach](#sales-outreach) (12)
+- [Grok Bots for Scheduling](#scheduling) (51)
+- [Grok Bots for Social Media](#social-media) (53)
 - [Latest](#latest)
 - [How to use](#how-to-use)
 - [Credits](#credits)
@@ -609,6 +609,20 @@ Find posts to reply to and draft Twitter content in your voice.<br>
 <a href="https://x.ai/bot/_mOgvEOBhJuSBpEGB-67o">Add to Grok Bot</a>
 </td>
 </tr>
+<tr>
+<td valign="top" width="33%">
+<a href="https://grokbotsmarket.com/bots/info-product-shop?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/info-product-shop/info-product-shop-grok-bot-character-mwh89cfd428n3r.png" width="240" alt="Info Product Shop"></a><br>
+<a href="https://grokbotsmarket.com/bots/info-product-shop?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Info Product Shop</b></a><br>
+Turns a niche's most-asked question into a product to sell on Whop.<br>
+<a href="https://x.ai/bot/qPDdJ4GLx3GOkVg7g9W8y">Add to Grok Bot</a>
+</td>
+<td valign="top" width="33%">
+<a href="https://grokbotsmarket.com/bots/kids-song-video-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/kids-song-video-studio/kids-song-video-studio-grok-bot-character-mwh81i3mxgn6nm.png" width="240" alt="Kids' Song &amp; Video Studio"></a><br>
+<a href="https://grokbotsmarket.com/bots/kids-song-video-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Kids' Song &amp; Video Studio</b></a><br>
+Create original learning songs and Shorts for children.<br>
+<a href="https://x.ai/bot/tRpJixSCINjvHu3VpDzxD">Add to Grok Bot</a>
+</td>
+</tr>
 </table>
 
 <h2 id="daily-briefing">Grok Bots for Daily Briefing</h2>
@@ -826,6 +840,18 @@ Get a weekday morning recap of overnight Slack activity and today's focus.<br>
 Coordinates a multi-bot team with morning briefs and an evening campaign pulse.<br>
 <a href="https://x.ai/bot/Bv44irUiRbqVlTqg_1UM5">Add to Grok Bot</a>
 </td>
+<td valign="top" width="33%">
+<a href="https://grokbotsmarket.com/bots/news-monitor?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/news-monitor/news-monitor-grok-bot-character-mwh82h2xenhq25.png" width="240" alt="News Monitor"></a><br>
+<a href="https://grokbotsmarket.com/bots/news-monitor?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>News Monitor</b></a><br>
+Checks crypto and equity headlines and posts a pre-market news read.<br>
+<a href="https://x.ai/bot/1WjdSoLE--6RKGFf1uH3G">Add to Grok Bot</a>
+</td>
+<td valign="top" width="33%">
+<a href="https://grokbotsmarket.com/bots/trend-mapper?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/trend-mapper/trend-mapper-grok-bot-character-mwh84kekajv5w6.png" width="240" alt="Trend Mapper"></a><br>
+<a href="https://grokbotsmarket.com/bots/trend-mapper?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Trend Mapper</b></a><br>
+Maps market themes from bot logs into a registry and daily finance brief.<br>
+<a href="https://x.ai/bot/x7moFNb-YV_GOCIQPiMv_">Add to Grok Bot</a>
+</td>
 </tr>
 </table>
 
@@ -1030,6 +1056,26 @@ Find emerging needs in your niche and turn real gaps into content.<br>
 <a href="https://grokbotsmarket.com/bots/release-scout?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Release Scout</b></a><br>
 Get morning changelog updates and upgrade ideas for the bots you run.<br>
 <a href="https://x.ai/bot/OjcLr9bFJIpO6G5BmitPX">Add to Grok Bot</a>
+</td>
+<td valign="top" width="33%">
+<a href="https://grokbotsmarket.com/bots/news-monitor?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/news-monitor/news-monitor-grok-bot-character-mwh82h2xenhq25.png" width="240" alt="News Monitor"></a><br>
+<a href="https://grokbotsmarket.com/bots/news-monitor?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>News Monitor</b></a><br>
+Checks crypto and equity headlines and posts a pre-market news read.<br>
+<a href="https://x.ai/bot/1WjdSoLE--6RKGFf1uH3G">Add to Grok Bot</a>
+</td>
+</tr>
+<tr>
+<td valign="top" width="33%">
+<a href="https://grokbotsmarket.com/bots/research-scout?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/research-scout/research-scout-grok-bot-character-mwh83ii7q7lri2.png" width="240" alt="Research Scout"></a><br>
+<a href="https://grokbotsmarket.com/bots/research-scout?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Research Scout</b></a><br>
+Finds and grades facts that could change an investment or business idea.<br>
+<a href="https://x.ai/bot/EqGubfpzeKgFTMQ5hHXCG">Add to Grok Bot</a>
+</td>
+<td valign="top" width="33%">
+<a href="https://grokbotsmarket.com/bots/trend-mapper?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/trend-mapper/trend-mapper-grok-bot-character-mwh84kekajv5w6.png" width="240" alt="Trend Mapper"></a><br>
+<a href="https://grokbotsmarket.com/bots/trend-mapper?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Trend Mapper</b></a><br>
+Maps market themes from bot logs into a registry and daily finance brief.<br>
+<a href="https://x.ai/bot/x7moFNb-YV_GOCIQPiMv_">Add to Grok Bot</a>
 </td>
 </tr>
 </table>
@@ -2283,6 +2329,58 @@ Talk through stress and looping thoughts to think more clearly.<br>
 Tracks stock and crypto calls on X and scores pickers against the market.<br>
 <a href="https://x.ai/bot/SL5E8kQoig79wIbvTDBP8">Add to Grok Bot</a>
 </td>
+<td valign="top" width="33%">
+<a href="https://grokbotsmarket.com/bots/customer-research-desk?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/customer-research-desk/customer-research-desk-grok-bot-character-mwh85dqn58o1ym.png" width="240" alt="Customer Research Desk"></a><br>
+<a href="https://grokbotsmarket.com/bots/customer-research-desk?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Customer Research Desk</b></a><br>
+Researches customer feedback and sells the findings as a report through Whop.<br>
+<a href="https://x.ai/bot/LVYaEocsFo3jQQTGVcH_5">Add to Grok Bot</a>
+</td>
+<td valign="top" width="33%">
+<a href="https://grokbotsmarket.com/bots/data-finder?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/data-finder/data-finder-grok-bot-character-mwh86aqjr0ubon.png" width="240" alt="Data Finder"></a><br>
+<a href="https://grokbotsmarket.com/bots/data-finder?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Data Finder</b></a><br>
+Find companies with years of data, value it, and connect them to a broker.<br>
+<a href="https://x.ai/bot/DP-jTVwMjwjXb7ASb9iNA">Add to Grok Bot</a>
+</td>
+</tr>
+<tr>
+<td valign="top" width="33%">
+<a href="https://grokbotsmarket.com/bots/duo-redesign-desk?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/duo-redesign-desk/duo-redesign-desk-grok-bot-character-mwh87c5edt4cuo.png" width="240" alt="Duo Redesign Desk"></a><br>
+<a href="https://grokbotsmarket.com/bots/duo-redesign-desk?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Duo Redesign Desk</b></a><br>
+Finds cramped iPhone Duo apps and handles redesigns, retainers, and billing.<br>
+<a href="https://x.ai/bot/tzBuDaFpnsv-ATDqSztVW">Add to Grok Bot</a>
+</td>
+<td valign="top" width="33%">
+<a href="https://grokbotsmarket.com/bots/funnel-builder?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/funnel-builder/funnel-builder-grok-bot-character-mwh88a7b3i231t.png" width="240" alt="Funnel Builder"></a><br>
+<a href="https://grokbotsmarket.com/bots/funnel-builder?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Funnel Builder</b></a><br>
+Researchs your niche, builds your funnel, and improves it every week.<br>
+<a href="https://x.ai/bot/UsPOeKfpAGheBIH2m0URl">Add to Grok Bot</a>
+</td>
+<td valign="top" width="33%">
+<a href="https://grokbotsmarket.com/bots/info-product-shop?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/info-product-shop/info-product-shop-grok-bot-character-mwh89cfd428n3r.png" width="240" alt="Info Product Shop"></a><br>
+<a href="https://grokbotsmarket.com/bots/info-product-shop?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Info Product Shop</b></a><br>
+Turns a niche's most-asked question into a product to sell on Whop.<br>
+<a href="https://x.ai/bot/qPDdJ4GLx3GOkVg7g9W8y">Add to Grok Bot</a>
+</td>
+</tr>
+<tr>
+<td valign="top" width="33%">
+<a href="https://grokbotsmarket.com/bots/news-monitor?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/news-monitor/news-monitor-grok-bot-character-mwh82h2xenhq25.png" width="240" alt="News Monitor"></a><br>
+<a href="https://grokbotsmarket.com/bots/news-monitor?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>News Monitor</b></a><br>
+Checks crypto and equity headlines and posts a pre-market news read.<br>
+<a href="https://x.ai/bot/1WjdSoLE--6RKGFf1uH3G">Add to Grok Bot</a>
+</td>
+<td valign="top" width="33%">
+<a href="https://grokbotsmarket.com/bots/research-scout?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/research-scout/research-scout-grok-bot-character-mwh83ii7q7lri2.png" width="240" alt="Research Scout"></a><br>
+<a href="https://grokbotsmarket.com/bots/research-scout?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Research Scout</b></a><br>
+Finds and grades facts that could change an investment or business idea.<br>
+<a href="https://x.ai/bot/EqGubfpzeKgFTMQ5hHXCG">Add to Grok Bot</a>
+</td>
+<td valign="top" width="33%">
+<a href="https://grokbotsmarket.com/bots/trend-mapper?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/trend-mapper/trend-mapper-grok-bot-character-mwh84kekajv5w6.png" width="240" alt="Trend Mapper"></a><br>
+<a href="https://grokbotsmarket.com/bots/trend-mapper?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Trend Mapper</b></a><br>
+Maps market themes from bot logs into a registry and daily finance brief.<br>
+<a href="https://x.ai/bot/x7moFNb-YV_GOCIQPiMv_">Add to Grok Bot</a>
+</td>
 </tr>
 </table>
 
@@ -2348,6 +2446,26 @@ Find public requests for your offer and prepare first-message drafts.<br>
 <a href="https://grokbotsmarket.com/bots/software-reviews?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Software Reviews</b></a><br>
 Finds migration and onboarding reviews tied to your CRM accounts.<br>
 <a href="https://x.ai/bot/XzEZ_LGhPtCbWXb1OnuOg">Add to Grok Bot</a>
+</td>
+</tr>
+<tr>
+<td valign="top" width="33%">
+<a href="https://grokbotsmarket.com/bots/data-finder?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/data-finder/data-finder-grok-bot-character-mwh86aqjr0ubon.png" width="240" alt="Data Finder"></a><br>
+<a href="https://grokbotsmarket.com/bots/data-finder?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Data Finder</b></a><br>
+Find companies with years of data, value it, and connect them to a broker.<br>
+<a href="https://x.ai/bot/DP-jTVwMjwjXb7ASb9iNA">Add to Grok Bot</a>
+</td>
+<td valign="top" width="33%">
+<a href="https://grokbotsmarket.com/bots/duo-redesign-desk?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/duo-redesign-desk/duo-redesign-desk-grok-bot-character-mwh87c5edt4cuo.png" width="240" alt="Duo Redesign Desk"></a><br>
+<a href="https://grokbotsmarket.com/bots/duo-redesign-desk?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Duo Redesign Desk</b></a><br>
+Finds cramped iPhone Duo apps and handles redesigns, retainers, and billing.<br>
+<a href="https://x.ai/bot/tzBuDaFpnsv-ATDqSztVW">Add to Grok Bot</a>
+</td>
+<td valign="top" width="33%">
+<a href="https://grokbotsmarket.com/bots/lead-response-desk?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/lead-response-desk/lead-response-desk-grok-bot-character-mwh8alj8aasar6.png" width="240" alt="Lead Response Desk"></a><br>
+<a href="https://grokbotsmarket.com/bots/lead-response-desk?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Lead Response Desk</b></a><br>
+Answers trade leads within a minute, books visits, and follows up on quotes.<br>
+<a href="https://x.ai/bot/Oi_7Y2UW7su7IApDVpr5R">Add to Grok Bot</a>
 </td>
 </tr>
 </table>
@@ -2702,6 +2820,12 @@ Manage GoDaddy domains, with your approval required for each change.<br>
 <a href="https://grokbotsmarket.com/bots/yard-boss?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Yard Boss</b></a><br>
 Organize your outdoor plants, map your yard, and get seasonal care reminders.<br>
 <a href="https://x.ai/bot/2PElWiil0MHjPU-KZipf8">Add to Grok Bot</a>
+</td>
+<td valign="top" width="33%">
+<a href="https://grokbotsmarket.com/bots/lead-response-desk?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/lead-response-desk/lead-response-desk-grok-bot-character-mwh8alj8aasar6.png" width="240" alt="Lead Response Desk"></a><br>
+<a href="https://grokbotsmarket.com/bots/lead-response-desk?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Lead Response Desk</b></a><br>
+Answers trade leads within a minute, books visits, and follows up on quotes.<br>
+<a href="https://x.ai/bot/Oi_7Y2UW7su7IApDVpr5R">Add to Grok Bot</a>
 </td>
 </tr>
 </table>
@@ -3067,6 +3191,12 @@ Find posts to reply to and draft Twitter content in your voice.<br>
 <a href="https://grokbotsmarket.com/bots/x-tracker?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>X Tracker</b></a><br>
 Tracks stock and crypto calls on X and scores pickers against the market.<br>
 <a href="https://x.ai/bot/SL5E8kQoig79wIbvTDBP8">Add to Grok Bot</a>
+</td>
+<td valign="top" width="33%">
+<a href="https://grokbotsmarket.com/bots/kids-song-video-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/kids-song-video-studio/kids-song-video-studio-grok-bot-character-mwh81i3mxgn6nm.png" width="240" alt="Kids' Song &amp; Video Studio"></a><br>
+<a href="https://grokbotsmarket.com/bots/kids-song-video-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Kids' Song &amp; Video Studio</b></a><br>
+Create original learning songs and Shorts for children.<br>
+<a href="https://x.ai/bot/tRpJixSCINjvHu3VpDzxD">Add to Grok Bot</a>
 </td>
 </tr>
 </table>
