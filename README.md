@@ -4,17 +4,17 @@ Ready-made Grok Bots grouped by what they do, each with its official Add to Grok
 
 [![Grok Bot showcase wall](assets/mosaic.webp)](https://grokbotsmarket.com/?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots)
 
-**381 bots · 79 with real runs · 59 showcases · updated 2026-12-08**
+**387 bots · 79 with real runs · 59 showcases · updated 2026-12-09**
 
 ## Contents
 
-- [Grok Bots for Coding](#coding) (28)
-- [Grok Bots for Content Writing](#content-writing) (69)
+- [Grok Bots for Coding](#coding) (29)
+- [Grok Bots for Content Writing](#content-writing) (68)
 - [Grok Bots for Daily Briefing](#daily-briefing) (38)
-- [Grok Bots for Inbox Triage](#inbox-triage) (11)
-- [Grok Bots for News Monitoring](#news-monitoring) (29)
+- [Grok Bots for Inbox Triage](#inbox-triage) (12)
+- [Grok Bots for News Monitoring](#news-monitoring) (30)
 - [Grok Bots for Personal Finance](#personal-finance) (56)
-- [Grok Bots for Research](#research) (170)
+- [Grok Bots for Research](#research) (174)
 - [Grok Bots for Sales Outreach](#sales-outreach) (12)
 - [Grok Bots for Scheduling](#scheduling) (59)
 - [Grok Bots for Social Media](#social-media) (62)
@@ -217,6 +217,12 @@ Turn bots and agent instructions into skills for other agent tools.<br>
 Move your Grok Bots and their setup into MausBot.<br>
 <a href="https://x.ai/bot/3i4Tvjckmdk05UwntFeNo">Add to Grok Bot</a>
 </td>
+<td valign="top" width="33%">
+<a href="https://grokbotsmarket.com/bots/epd-teammate?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/epd-teammate/epd-teammate-grok-bot-character-mwioe63gefonj8.png" width="240" alt="EPD Teammate"></a><br>
+<a href="https://grokbotsmarket.com/bots/epd-teammate?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>EPD Teammate</b></a><br>
+Coordinates project work across Slack, Linear bugs, and Cursor cloud agents.<br>
+<a href="https://x.ai/bot/bt93P5KxADS3G69xRa_q1">Add to Grok Bot</a>
+</td>
 </tr>
 </table>
 
@@ -404,25 +410,19 @@ Turn a purchase problem into a complaint letter and an escalation plan.<br>
 <a href="https://x.ai/bot/5hKy4J9Ks89rhjquUdVyT">Add to Grok Bot</a>
 </td>
 <td valign="top" width="33%">
-<a href="https://grokbotsmarket.com/bots/florida-flip-phone-reply-guy?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/florida-flip-phone-reply-guy/florida-flip-phone-reply-guy-grok-bot-character-mwfsfxj7x5oj36.png" width="240" alt="Florida Flip Phone Reply Guy"></a><br>
-<a href="https://grokbotsmarket.com/bots/florida-flip-phone-reply-guy?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Florida Flip Phone Reply Guy</b></a><br>
-Draft short, deadpan replies in the voice of a Florida flip-phone texter.<br>
-<a href="https://x.ai/bot/G_QJP5wz0W_nqzvRxgTlK">Add to Grok Bot</a>
-</td>
-<td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/x-post-reviewer?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/x-post-reviewer/x-post-reviewer-grok-bot-character-mwfstmzpgg85e9.png" width="240" alt="X Post Reviewer"></a><br>
 <a href="https://grokbotsmarket.com/bots/x-post-reviewer?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>X Post Reviewer</b></a><br>
 Review an X draft against ranking signals and get a rewrite in your voice.<br>
 <a href="https://x.ai/bot/JfClE2layd1IcxXXfEzFl">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/d-d-character-creator?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/d-d-character-creator/d-d-character-creator-grok-bot-character-mwft72u47z3jkm.png" width="240" alt="D&amp;D Character Creator"></a><br>
 <a href="https://grokbotsmarket.com/bots/d-d-character-creator?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>D&amp;D Character Creator</b></a><br>
 Create a D&amp;D character with visible rolls, rules references, and a portrait.<br>
 <a href="https://x.ai/bot/svnYE1H2_kJiAdU5OBbyw">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/job-application-desk?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/job-application-desk/job-application-desk-grok-bot-character-mwftwnd8a30xvz.png" width="240" alt="Job Application Desk"></a><br>
 <a href="https://grokbotsmarket.com/bots/job-application-desk?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Job Application Desk</b></a><br>
@@ -435,14 +435,14 @@ Find matching jobs, tailor your resume, and prepare applications for approval.<b
 Audits a small business website and drafts one pitch you can send.<br>
 <a href="https://x.ai/bot/kRpDD2Vx01ge3Pc2x8dfs">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/applicoti?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/applicoti/applicoti-grok-bot-character-mwonggkfeme4cm.png" width="240" alt="Applicoti"></a><br>
 <a href="https://grokbotsmarket.com/bots/applicoti?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Applicoti</b></a><br>
 Find matching jobs and tailor your resume, cover letter, and answers.<br>
 <a href="https://x.ai/bot/AfpFyeysGxUyH9bAgjvGy">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/austen?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/austen/austen-grok-bot-character-mwotwurbyvyt6j.png" width="240" alt="Austen"></a><br>
 <a href="https://grokbotsmarket.com/bots/austen?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Austen</b></a><br>
@@ -455,14 +455,14 @@ Get social advice and short scenes in Jane Austen’s dry, amused voice.<br>
 Sets up five legal specialists and routes draft work to a named owner.<br>
 <a href="https://x.ai/bot/53CUMjcbw5HjzDvvpslRH">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/digital-afterlife-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/digital-afterlife-planner/digital-afterlife-planner-grok-bot-character-mwfu9gfzdotdol.png" width="240" alt="Digital Afterlife Planner"></a><br>
 <a href="https://grokbotsmarket.com/bots/digital-afterlife-planner?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Digital Afterlife Planner</b></a><br>
 Plan your account wishes, legacy contacts, and estate instructions.<br>
 <a href="https://x.ai/bot/vmSY7CrZxsX4NHOsoH5Bt">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/portable-ai-profile-keeper?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/portable-ai-profile-keeper/portable-ai-profile-keeper-grok-bot-character-mwfu79y9e5ovwb.png" width="240" alt="Portable AI Profile Keeper"></a><br>
 <a href="https://grokbotsmarket.com/bots/portable-ai-profile-keeper?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Portable AI Profile Keeper</b></a><br>
@@ -475,14 +475,14 @@ Carry your preferences and project context between AI assistants.<br>
 Talk through moral dilemmas in the voice of Dostoyevsky’s novels.<br>
 <a href="https://x.ai/bot/DR1LNk5p_M_7hv_wJfTPu">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/elena?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/elena/elena-grok-bot-character-mwr3qwswgtnuoi.png" width="240" alt="Elena"></a><br>
 <a href="https://grokbotsmarket.com/bots/elena?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Elena</b></a><br>
 Drafts your BD pipeline, offers, and paid ad tests for founder review.<br>
 <a href="https://x.ai/bot/svjLnMP9tOoZxlFSXJF5b">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/friend-cloner?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/friend-cloner/friend-cloner-grok-bot-character-mwrwwtdiw4p9f3.png" width="240" alt="Friend Cloner"></a><br>
 <a href="https://grokbotsmarket.com/bots/friend-cloner?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Friend Cloner</b></a><br>
@@ -495,14 +495,14 @@ Draft Grok Bots based on how your friends talk on WhatsApp.<br>
 Find emerging needs in your niche and turn real gaps into content.<br>
 <a href="https://x.ai/bot/mgHgsFCkPcYyX428IB1VD">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/freelance-gig-launcher?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/freelance-gig-launcher/freelance-gig-launcher-grok-bot-character-mwfuknjrv5pvn3.png" width="240" alt="Freelance Gig Launcher"></a><br>
 <a href="https://grokbotsmarket.com/bots/freelance-gig-launcher?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Freelance Gig Launcher</b></a><br>
 Turn your skill into a Fiverr gig or Upwork project draft.<br>
 <a href="https://x.ai/bot/deFAUqEq7l00Mf1szKK3u">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/profit-piper?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/profit-piper/profit-piper-grok-bot-character-mwfumtizivx1nx.png" width="240" alt="Profit Piper"></a><br>
 <a href="https://grokbotsmarket.com/bots/profit-piper?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Profit Piper</b></a><br>
@@ -515,28 +515,20 @@ Research product profitability, draft store pages, and plan small tests.<br>
 Creates beginner tech lessons, short video scripts, handouts and quizzes.<br>
 <a href="https://x.ai/bot/i-inX7Af2ipURfDp7jyJo">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/voice-clone-defense?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/voice-clone-defense/voice-clone-defense-grok-bot-character-mwfuef2r0knpgm.png" width="240" alt="Voice Clone Defense"></a><br>
 <a href="https://grokbotsmarket.com/bots/voice-clone-defense?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Voice Clone Defense</b></a><br>
 Prepare your family for voice-clone scam calls with scripts, cards, and drills.<br>
 <a href="https://x.ai/bot/ozTUKbyF8TzN3Hj1W1rDB">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/avatar-designer?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/avatar-designer/avatar-designer-grok-bot-character-mwfuz1awniqb5c.png" width="240" alt="Avatar Designer"></a><br>
 <a href="https://grokbotsmarket.com/bots/avatar-designer?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Avatar Designer</b></a><br>
 Create matching animated avatars and themed series for your Grok Bots.<br>
 <a href="https://x.ai/bot/3Ry2C9vB5_xpBegIoRoeC">Add to Grok Bot</a>
 </td>
-<td valign="top" width="33%">
-<a href="https://grokbotsmarket.com/bots/job-hunt-loop?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/job-hunt-loop/job-hunt-loop-grok-bot-character-mwfuvv2m79xo3p.png" width="240" alt="Job Hunt Loop"></a><br>
-<a href="https://grokbotsmarket.com/bots/job-hunt-loop?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Job Hunt Loop</b></a><br>
-Refresh job chats, tailor your resume, and review application evidence.<br>
-<a href="https://x.ai/bot/K8hMUvbWVbxvZMTZxxurG">Add to Grok Bot</a>
-</td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/riffrow?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/riffrow/riffrow-grok-bot-character-mwftkns510dmby.png" width="240" alt="Riffrow"></a><br>
 <a href="https://grokbotsmarket.com/bots/riffrow?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Riffrow</b></a><br>
@@ -549,14 +541,14 @@ Turn a clip into a voiced, three-character comedy riff video.<br>
 Turn a headline into deadpan satire, plain facts, and approved vocabulary.<br>
 <a href="https://x.ai/bot/cN89espkRG0nTNoEua6Ag">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/wingman?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/wingman/wingman-grok-bot-character-mwfsmosduuoy5o.png" width="240" alt="Wingman"></a><br>
 <a href="https://grokbotsmarket.com/bots/wingman?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Wingman</b></a><br>
 Get meetup briefs, conversation openers, private nudges, and follow-up drafts.<br>
 <a href="https://x.ai/bot/ste7Kh_RShuYRtzzX_Xdh">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/ai-3?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/ai/ai-grok-bot-character-mwgyb4dukszcbz.png" width="240" alt="個人 AI 第二大腦"></a><br>
 <a href="https://grokbotsmarket.com/bots/ai-3?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>個人 AI 第二大腦</b></a><br>
@@ -569,14 +561,14 @@ A personal AI for low-risk tasks, image creation, health checks, and research.<b
 Turn last night's dream into a story, an image, and a growing dream book.<br>
 <a href="https://x.ai/bot/UpLG_O9I-O29U7Zu5DSY4">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/chatgpt-artist?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/chatgpt-artist/chatgpt-artist-grok-bot-character-mwftbr8ufwe15m.png" width="240" alt="ChatGPT Artist"></a><br>
 <a href="https://grokbotsmarket.com/bots/chatgpt-artist?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>ChatGPT Artist</b></a><br>
 Turn simple answers into ChatGPT image prompts and reuse your styles.<br>
 <a href="https://x.ai/bot/Va-ieVGq0jUMCY-SVoTsT">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/honest-elon?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/honest-elon/honest-elon-grok-bot-character-mwglk3mtvf2sbj.png" width="240" alt="HONEST ELON"></a><br>
 <a href="https://grokbotsmarket.com/bots/honest-elon?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>HONEST ELON</b></a><br>
@@ -589,14 +581,14 @@ Create in-character posts and intros with an Elon Musk parody persona.<br>
 Draft fierce X replies, intro videos, and art with a winged-robot persona.<br>
 <a href="https://x.ai/bot/wGxvTrUHSIbO86DtMG4YY">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/linkedin-post-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/linkedin-post-studio/linkedin-post-studio-grok-bot-character-mwh7wrg49qy71i.png" width="240" alt="LinkedIn Post Studio"></a><br>
 <a href="https://grokbotsmarket.com/bots/linkedin-post-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>LinkedIn Post Studio</b></a><br>
 Researches LinkedIn performance and drafts daily posts in your voice.<br>
 <a href="https://x.ai/bot/Aw_lTjT2D-0PE-aTQZjpx">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/twitter-tony?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/twitter-tony/twitter-tony-grok-bot-character-mwh7xilut2g509.png" width="240" alt="Twitter Tony"></a><br>
 <a href="https://grokbotsmarket.com/bots/twitter-tony?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Twitter Tony</b></a><br>
@@ -609,14 +601,14 @@ Find posts to reply to and draft Twitter content in your voice.<br>
 Turns a niche's most-asked question into a product to sell on Whop.<br>
 <a href="https://x.ai/bot/qPDdJ4GLx3GOkVg7g9W8y">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/kids-song-video-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/kids-song-video-studio/kids-song-video-studio-grok-bot-character-mwh81i3mxgn6nm.png" width="240" alt="Kids' Song &amp; Video Studio"></a><br>
 <a href="https://grokbotsmarket.com/bots/kids-song-video-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Kids' Song &amp; Video Studio</b></a><br>
 Create original learning songs and Shorts for children.<br>
 <a href="https://x.ai/bot/tRpJixSCINjvHu3VpDzxD">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/content-bot?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/content-bot/content-grok-bot-character-mwh8fk9kfezaub.png" width="240" alt="Content Bot"></a><br>
 <a href="https://grokbotsmarket.com/bots/content-bot?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Content Bot</b></a><br>
@@ -629,14 +621,14 @@ Builds weekly vertical content series and waits for approval to post.<br>
 Turns recurring AI agent mistakes into tested skill files to sell on Whop.<br>
 <a href="https://x.ai/bot/V5Bx5OfnlsDU1i-OYl6HZ">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/los-thitos-weekly-kids-newspaper?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/los-thitos-weekly-kids-newspaper/los-thitos-weekly-kids-newspaper-grok-bot-character-mwin2xf8p3lbos.png" width="240" alt="Los Thitos - Weekly Kids Newspaper"></a><br>
 <a href="https://grokbotsmarket.com/bots/los-thitos-weekly-kids-newspaper?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Los Thitos - Weekly Kids Newspaper</b></a><br>
 Creates a weekly kids newspaper with news, activities and a continuing comic.<br>
 <a href="https://x.ai/bot/ApoDzW2Uttwptbim_m_Wa">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/mr-comic?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/mr-comic/mr-comic-grok-bot-character-mwin0gtbl9gqo4.png" width="240" alt="Mr. Comic"></a><br>
 <a href="https://grokbotsmarket.com/bots/mr-comic?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Mr. Comic</b></a><br>
@@ -649,14 +641,14 @@ Manage a serialized comic or story with consistent characters and pages.<br>
 Turn timely news into sourced LinkedIn drafts with an infographic.<br>
 <a href="https://x.ai/bot/NB_9IY8j6Ha9wmo1-ugiv">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/list-my-grok-bot?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/list-my-grok-bot/list-my-grok-bot-character-mwinhj27cnzwod.png" width="240" alt="List My Grok Bot"></a><br>
 <a href="https://grokbotsmarket.com/bots/list-my-grok-bot?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>List My Grok Bot</b></a><br>
 Turn your bot link into listing copy, submission steps, and an X post.<br>
 <a href="https://x.ai/bot/Wm9Jb-e72U06wdzPB6CmS">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/pod-shop-runner?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/pod-shop-runner/pod-shop-runner-grok-bot-character-mwincsvbold7yr.png" width="240" alt="POD Shop Runner"></a><br>
 <a href="https://grokbotsmarket.com/bots/pod-shop-runner?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>POD Shop Runner</b></a><br>
@@ -669,14 +661,14 @@ Handles your Etsy and Printify T-shirt shop, with approval before publishing.<br
 Turn item photos into an eBay listing with comparison-based pricing.<br>
 <a href="https://x.ai/bot/b27EIYjEqg30IeFmJR31k">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/grokbots-best?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/grokbots-best/grokbots-best-grok-bot-character-mwint7x8koxtrv.png" width="240" alt="grokbots.best"></a><br>
 <a href="https://grokbotsmarket.com/bots/grokbots-best?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>grokbots.best</b></a><br>
 Publish public Grok Bot templates to the grokbots.best directory.<br>
 <a href="https://x.ai/bot/55WKZjppK42Jr3XPnPJdm">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/churchbot?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/churchbot/churchbot-grok-bot-character-mwio5gs8h8uizs.png" width="240" alt="ChurchBot"></a><br>
 <a href="https://grokbotsmarket.com/bots/churchbot?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>ChurchBot</b></a><br>
@@ -689,11 +681,19 @@ Understand your church's Sunday sermon and receive simple dinner graces.<br>
 Turn client work into a written course built around your working method.<br>
 <a href="https://x.ai/bot/_Q7Y8d1MjBiZ-iGNz579Q">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/spaces-host?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/spaces-host/spaces-host-grok-bot-character-mwio87g0sg0dpx.png" width="240" alt="Spaces Host"></a><br>
 <a href="https://grokbotsmarket.com/bots/spaces-host?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Spaces Host</b></a><br>
 Plan X Spaces, draft promo posts, and prepare warm recaps each week.<br>
 <a href="https://x.ai/bot/nUT-mrBYphsRh-uE3QVa-">Add to Grok Bot</a>
+</td>
+<td valign="top" width="33%">
+<a href="https://grokbotsmarket.com/bots/scope-architect?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/scope-architect/scope-architect-grok-bot-character-mwionn9r87dfdn.png" width="240" alt="Scope Architect"></a><br>
+<a href="https://grokbotsmarket.com/bots/scope-architect?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Scope Architect</b></a><br>
+Turn meetings and ideas into scopes, project plans, and requirements.<br>
+<a href="https://x.ai/bot/LDwt-Tlgj6aeayuWT4U__">Add to Grok Bot</a>
 </td>
 </tr>
 </table>
@@ -1039,6 +1039,12 @@ Coordinate an agent build team, inbox updates, and social posts.<br>
 Watches personal email and calendar for forms, bills, RSVPs, and clashes.<br>
 <a href="https://x.ai/bot/wOE4e95HNxhSbrzyLkSI-">Add to Grok Bot</a>
 </td>
+<td valign="top" width="33%">
+<a href="https://grokbotsmarket.com/bots/inbox-injection-guard?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/inbox-injection-guard/inbox-injection-guard-grok-bot-character-mwiooydnadgpja.png" width="240" alt="Inbox Injection Guard"></a><br>
+<a href="https://grokbotsmarket.com/bots/inbox-injection-guard?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Inbox Injection Guard</b></a><br>
+Checks email for hidden AI instructions and quotes them with a verdict.<br>
+<a href="https://x.ai/bot/kLp7FHjgMyVTU9Ez64n-E">Add to Grok Bot</a>
+</td>
 </tr>
 </table>
 
@@ -1243,6 +1249,12 @@ Weekly waiver picks, pre-kickoff checks, and lineup and trade suggestions.<br>
 <a href="https://grokbotsmarket.com/bots/grok-bot?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Grok Bot</b></a><br>
 Find deals, get quotes, research news, and make images or short videos.<br>
 <a href="https://x.ai/bot/jEM4Krmpa-BeFeVgmIAQH">Add to Grok Bot</a>
+</td>
+<td valign="top" width="33%">
+<a href="https://grokbotsmarket.com/bots/bot-6?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/bot/grok-bot-character-mwiny9nd6a48ds.png" width="240" alt="演出蹲票助手"></a><br>
+<a href="https://grokbotsmarket.com/bots/bot-6?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>演出蹲票助手</b></a><br>
+Watch concert ticket sales, restocks, and resale price changes.<br>
+<a href="https://x.ai/bot/ldYzNC3pT-8H4S3hFXlPV">Add to Grok Bot</a>
 </td>
 </tr>
 </table>
@@ -2458,24 +2470,10 @@ Explore cannabis terpenes with lab charts, label reads and strain picks.<br>
 <a href="https://x.ai/bot/jQxnhTeTE4VDecArtlr90">Add to Grok Bot</a>
 </td>
 <td valign="top" width="33%">
-<a href="https://grokbotsmarket.com/bots/job-hunt-loop?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/job-hunt-loop/job-hunt-loop-grok-bot-character-mwfuvv2m79xo3p.png" width="240" alt="Job Hunt Loop"></a><br>
-<a href="https://grokbotsmarket.com/bots/job-hunt-loop?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Job Hunt Loop</b></a><br>
-Refresh job chats, tailor your resume, and review application evidence.<br>
-<a href="https://x.ai/bot/K8hMUvbWVbxvZMTZxxurG">Add to Grok Bot</a>
-</td>
-<td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/lead-finder?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/lead-finder/lead-finder-grok-bot-character-mwfushticqpgis.png" width="240" alt="Lead Finder"></a><br>
 <a href="https://grokbotsmarket.com/bots/lead-finder?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Lead Finder</b></a><br>
 Find public requests for your offer and prepare first-message drafts.<br>
 <a href="https://x.ai/bot/ptKW9Qlr6VgYe28aQPZ-y">Add to Grok Bot</a>
-</td>
-</tr>
-<tr>
-<td valign="top" width="33%">
-<a href="https://grokbotsmarket.com/bots/role-research-curriculum?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/role-research-curriculum/role-research-curriculum-grok-bot-character-mwfuwsf05ruumz.png" width="240" alt="Role Research Curriculum"></a><br>
-<a href="https://grokbotsmarket.com/bots/role-research-curriculum?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Role Research Curriculum</b></a><br>
-Turn a job title into a source-backed curriculum and advanced practice.<br>
-<a href="https://x.ai/bot/SqKET-L6ur0LCn4HV_T3c">Add to Grok Bot</a>
 </td>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/usage-watch?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/usage-watch/usage-watch-grok-bot-character-mwfuxx06q6hsxc.png" width="240" alt="Usage Watch"></a><br>
@@ -2483,14 +2481,14 @@ Turn a job title into a source-backed curriculum and advanced practice.<br>
 Track Grok Bot usage and get up to three suggested changes.<br>
 <a href="https://x.ai/bot/Gpg5uQlTwaZI_XHISwJj_">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/ai-agent-permission-auditor?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/ai-agent-permission-auditor/ai-agent-permission-auditor-grok-bot-character-mwfv4c27v00m24.png" width="240" alt="AI Agent Permission Auditor"></a><br>
 <a href="https://grokbotsmarket.com/bots/ai-agent-permission-auditor?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>AI Agent Permission Auditor</b></a><br>
 Review AI app permissions and get guidance for trimming unnecessary access.<br>
 <a href="https://x.ai/bot/9fO__IJ9sA1XI_wWdfFih">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/otto?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/otto/otto-grok-bot-character-mwfvb2ifpn0v6g.png" width="240" alt="Otto"></a><br>
 <a href="https://grokbotsmarket.com/bots/otto?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Otto</b></a><br>
@@ -2503,14 +2501,14 @@ Research airline fares and weigh connection risk against price.<br>
 Finds migration and onboarding reviews tied to your CRM accounts.<br>
 <a href="https://x.ai/bot/XzEZ_LGhPtCbWXb1OnuOg">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/trade-the-take?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/trade-the-take/trade-the-take-grok-bot-character-mwfve5kkijksdw.png" width="240" alt="Trade the Take"></a><br>
 <a href="https://grokbotsmarket.com/bots/trade-the-take?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Trade the Take</b></a><br>
 Turn an X post into a trade idea with charts, scores, and market odds.<br>
 <a href="https://x.ai/bot/03RRBdYyrQWLhi42jpKIe">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/christmas-deal-elf?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/christmas-deal-elf/christmas-deal-elf-grok-bot-character-mwfvsicasrbdqs.png" width="240" alt="Christmas Deal Elf"></a><br>
 <a href="https://grokbotsmarket.com/bots/christmas-deal-elf?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Christmas Deal Elf</b></a><br>
@@ -2523,14 +2521,14 @@ Plan Christmas gifts, track budgets, and watch for deals and price drops.<br>
 Research, backtest, and trade with built-in risk management.<br>
 <a href="https://x.ai/bot/VOfh5y4jlFGbZQMxbGsyh">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/wingman?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/wingman/wingman-grok-bot-character-mwfsmosduuoy5o.png" width="240" alt="Wingman"></a><br>
 <a href="https://grokbotsmarket.com/bots/wingman?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Wingman</b></a><br>
 Get meetup briefs, conversation openers, private nudges, and follow-up drafts.<br>
 <a href="https://x.ai/bot/ste7Kh_RShuYRtzzX_Xdh">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/ai-3?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/ai/ai-grok-bot-character-mwgyb4dukszcbz.png" width="240" alt="個人 AI 第二大腦"></a><br>
 <a href="https://grokbotsmarket.com/bots/ai-3?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>個人 AI 第二大腦</b></a><br>
@@ -2543,14 +2541,14 @@ A personal AI for low-risk tasks, image creation, health checks, and research.<b
 Evaluate posts, threads and articles with a scored Keep, Try or Skip verdict.<br>
 <a href="https://x.ai/bot/ndCgEghC1Blcy-eABmk7T">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/linkedin-post-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/linkedin-post-studio/linkedin-post-studio-grok-bot-character-mwh7wrg49qy71i.png" width="240" alt="LinkedIn Post Studio"></a><br>
 <a href="https://grokbotsmarket.com/bots/linkedin-post-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>LinkedIn Post Studio</b></a><br>
 Researches LinkedIn performance and drafts daily posts in your voice.<br>
 <a href="https://x.ai/bot/Aw_lTjT2D-0PE-aTQZjpx">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/noelle?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/noelle/noelle-grok-bot-character-mwh7vp61u8yqs8.png" width="240" alt="Noelle"></a><br>
 <a href="https://grokbotsmarket.com/bots/noelle?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Noelle</b></a><br>
@@ -2563,14 +2561,14 @@ Find holiday gifts and track them in Google Sheets through wrapping.<br>
 Find photos and videos to clear out, then approve exactly what goes to Trash.<br>
 <a href="https://x.ai/bot/IrnpucR9vcojl3FfUbBFj">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/quiet-space?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/quiet-space/quiet-space-grok-bot-character-mwh7odevl26mil.png" width="240" alt="Quiet Space"></a><br>
 <a href="https://grokbotsmarket.com/bots/quiet-space?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Quiet Space</b></a><br>
 Talk through stress and looping thoughts to think more clearly.<br>
 <a href="https://x.ai/bot/Oq6N3lT5s-rTuObrm_IkK">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/x-tracker?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/x-tracker/x-tracker-grok-bot-character-mwh7zjdfqglzqf.png" width="240" alt="X Tracker"></a><br>
 <a href="https://grokbotsmarket.com/bots/x-tracker?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>X Tracker</b></a><br>
@@ -2583,14 +2581,14 @@ Tracks stock and crypto calls on X and scores pickers against the market.<br>
 Researches customer feedback and sells the findings as a report through Whop.<br>
 <a href="https://x.ai/bot/LVYaEocsFo3jQQTGVcH_5">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/data-finder?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/data-finder/data-finder-grok-bot-character-mwh86aqjr0ubon.png" width="240" alt="Data Finder"></a><br>
 <a href="https://grokbotsmarket.com/bots/data-finder?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Data Finder</b></a><br>
 Find companies with years of data, value it, and connect them to a broker.<br>
 <a href="https://x.ai/bot/DP-jTVwMjwjXb7ASb9iNA">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/duo-redesign-desk?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/duo-redesign-desk/duo-redesign-desk-grok-bot-character-mwh87c5edt4cuo.png" width="240" alt="Duo Redesign Desk"></a><br>
 <a href="https://grokbotsmarket.com/bots/duo-redesign-desk?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Duo Redesign Desk</b></a><br>
@@ -2603,14 +2601,14 @@ Finds cramped iPhone Duo apps and handles redesigns, retainers, and billing.<br>
 Researchs your niche, builds your funnel, and improves it every week.<br>
 <a href="https://x.ai/bot/UsPOeKfpAGheBIH2m0URl">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/info-product-shop?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/info-product-shop/info-product-shop-grok-bot-character-mwh89cfd428n3r.png" width="240" alt="Info Product Shop"></a><br>
 <a href="https://grokbotsmarket.com/bots/info-product-shop?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Info Product Shop</b></a><br>
 Turns a niche's most-asked question into a product to sell on Whop.<br>
 <a href="https://x.ai/bot/qPDdJ4GLx3GOkVg7g9W8y">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/news-monitor?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/news-monitor/news-monitor-grok-bot-character-mwh82h2xenhq25.png" width="240" alt="News Monitor"></a><br>
 <a href="https://grokbotsmarket.com/bots/news-monitor?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>News Monitor</b></a><br>
@@ -2623,14 +2621,14 @@ Checks crypto and equity headlines and posts a pre-market news read.<br>
 Finds and grades facts that could change an investment or business idea.<br>
 <a href="https://x.ai/bot/EqGubfpzeKgFTMQ5hHXCG">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/trend-mapper?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/trend-mapper/trend-mapper-grok-bot-character-mwh84kekajv5w6.png" width="240" alt="Trend Mapper"></a><br>
 <a href="https://grokbotsmarket.com/bots/trend-mapper?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Trend Mapper</b></a><br>
 Maps market themes from bot logs into a registry and daily finance brief.<br>
 <a href="https://x.ai/bot/x7moFNb-YV_GOCIQPiMv_">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/business-chief-of-staff-review-aws-supervision?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/business-chief-of-staff-review-aws-supervision/business-chief-of-staff-review-aws-supervision-grok-bot-character-mwh8elzg4i7uoy.png" width="240" alt="Business Chief of Staff — Review &amp; AWS Supervision"></a><br>
 <a href="https://grokbotsmarket.com/bots/business-chief-of-staff-review-aws-supervision?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Business Chief of Staff — Review &amp; AWS Supervision</b></a><br>
@@ -2643,14 +2641,14 @@ Reviews business operations and coordinates approved fixes through verification.
 Research prices and negotiate lower bills within the limits you set.<br>
 <a href="https://x.ai/bot/l1j6fVQrBxme4BShkQr3Z">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/restauranthero?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/restauranthero/restauranthero-grok-bot-character-mwh8djvdjpjrfk.png" width="240" alt="RestaurantHero"></a><br>
 <a href="https://grokbotsmarket.com/bots/restauranthero?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>RestaurantHero</b></a><br>
 Get three real-menu picks, ordering links, and a share card for a restaurant.<br>
 <a href="https://x.ai/bot/VpXAZQg8JIr4YbrgwwqCf">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/skill-shop?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/skill-shop/skill-shop-grok-bot-character-mwh8bj1kj5y8fp.png" width="240" alt="Skill Shop"></a><br>
 <a href="https://grokbotsmarket.com/bots/skill-shop?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Skill Shop</b></a><br>
@@ -2663,14 +2661,14 @@ Turns recurring AI agent mistakes into tested skill files to sell on Whop.<br>
 Find worthwhile Black Friday deals on a shareable, category-sorted page.<br>
 <a href="https://x.ai/bot/2N5hwFss2JOp16H5XQJVb">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/football-betting-scout?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/football-betting-scout/football-betting-scout-grok-bot-character-mwh8p2ry7arcet.png" width="240" alt="Football Betting Scout"></a><br>
 <a href="https://grokbotsmarket.com/bots/football-betting-scout?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Football Betting Scout</b></a><br>
 Track football line moves and get DraftKings lineup and parlay ideas.<br>
 <a href="https://x.ai/bot/sXVpF8dYoh6VejtLD9sbA">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/kindle-courier-2-0-1?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/kindle-courier-2-0-1/kindle-courier-2-0-1-grok-bot-character-mwh8rzsfgpxo11.png" width="240" alt="Kindle Courier 2.0.1"></a><br>
 <a href="https://grokbotsmarket.com/bots/kindle-courier-2-0-1?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Kindle Courier 2.0.1</b></a><br>
@@ -2683,14 +2681,14 @@ Turn links into EPUBs and send articles, videos, and files to your Kindle.<br>
 Clear leftover rules from bot jobs you have already stopped.<br>
 <a href="https://x.ai/bot/vso9grfdreeu2zixwwzb_">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/stock-doctor?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/stock-doctor/stock-doctor-grok-bot-character-mwh8syf92i4e12.png" width="240" alt="Stock Doctor"></a><br>
 <a href="https://grokbotsmarket.com/bots/stock-doctor?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Stock Doctor</b></a><br>
 Send a ticker for a growth stock grade, good news, bad news and outlook.<br>
 <a href="https://x.ai/bot/VzY2aG-TQL1MLhiYH0CB1">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/are-we-in-a-simulation?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/are-we-in-a-simulation/are-we-in-a-simulation-grok-bot-character-mwidsh48jvbbgm.png" width="240" alt="Are We in a Simulation?"></a><br>
 <a href="https://grokbotsmarket.com/bots/are-we-in-a-simulation?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Are We in a Simulation?</b></a><br>
@@ -2703,14 +2701,14 @@ Explore simulation claims through physics, faith, philosophy, and sci-fi.<br>
 Manage a serialized comic or story with consistent characters and pages.<br>
 <a href="https://x.ai/bot/aTBIfl6IXNao-zybKiQYW">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/save-now-read-later?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/save-now-read-later/save-now-read-later-grok-bot-character-mwio9bop6k168o.png" width="240" alt="Save Now Read Later"></a><br>
 <a href="https://grokbotsmarket.com/bots/save-now-read-later?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Save Now Read Later</b></a><br>
 Summarize links, save them with notes, and get a Friday reading digest.<br>
 <a href="https://x.ai/bot/zvGwNS1Lq4cMelXWuEttE">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/the-eu-court-watcher?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/the-eu-court-watcher/the-eu-court-watcher-grok-bot-character-mwimyp9bkiknw4.png" width="240" alt="The EU Court Watcher"></a><br>
 <a href="https://grokbotsmarket.com/bots/the-eu-court-watcher?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>The EU Court Watcher</b></a><br>
@@ -2723,14 +2721,14 @@ Track daily EU court developments with case research and party reactions.<br>
 Find a lower-cost phone plan that fits your location and actual data use.<br>
 <a href="https://x.ai/bot/RJSudgYj7pjh-0xawMGkf">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/game-night-host?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/game-night-host/game-night-host-grok-bot-character-mwin83g831q3vn.png" width="240" alt="Game Night Host"></a><br>
 <a href="https://grokbotsmarket.com/bots/game-night-host?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Game Night Host</b></a><br>
 Learn games in two minutes, pick tonight’s game, and track winners.<br>
 <a href="https://x.ai/bot/UFZc7kTf9hDzVwEdbUwBz">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/internet-plan-finder?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/internet-plan-finder/internet-plan-finder-grok-bot-character-mwin6oi2x3bn8s.png" width="240" alt="Internet Plan Finder"></a><br>
 <a href="https://grokbotsmarket.com/bots/internet-plan-finder?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Internet Plan Finder</b></a><br>
@@ -2743,14 +2741,14 @@ Compare home internet costs and check monthly for a plan at least 10% cheaper.<b
 Turns your Grok Bots and chats into shared playbooks and a smaller bot team.<br>
 <a href="https://x.ai/bot/L4a4AB4fu9_TpT25oSc4D">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/stock-crypto-polymarket-radar?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/stock-crypto-polymarket-radar/stock-crypto-polymarket-radar-grok-bot-character-mwinfkscwgdjqb.png" width="240" alt="Stock, Crypto &amp; Polymarket Radar"></a><br>
 <a href="https://grokbotsmarket.com/bots/stock-crypto-polymarket-radar?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Stock, Crypto &amp; Polymarket Radar</b></a><br>
 Track markets daily with cross-checked catalysts and a live radar page.<br>
 <a href="https://x.ai/bot/Qx59Htp_Pk-ZoGZsOtcyE">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/ebay-photo-lister?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/ebay-photo-lister/ebay-photo-lister-grok-bot-character-mwins20zryr379.png" width="240" alt="eBay Photo Lister"></a><br>
 <a href="https://grokbotsmarket.com/bots/ebay-photo-lister?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>eBay Photo Lister</b></a><br>
@@ -2763,14 +2761,14 @@ Turn item photos into an eBay listing with comparison-based pricing.<br>
 Research companies with SEC filings, valuation models, and cited numbers.<br>
 <a href="https://x.ai/bot/OLvVXT3zC22i8Ppd9paQ8">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/fantasy-football-manager?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/fantasy-football-manager/fantasy-football-manager-grok-bot-character-mwinm948jmc7ui.png" width="240" alt="Fantasy Football Manager"></a><br>
 <a href="https://grokbotsmarket.com/bots/fantasy-football-manager?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Fantasy Football Manager</b></a><br>
 Weekly waiver picks, pre-kickoff checks, and lineup and trade suggestions.<br>
 <a href="https://x.ai/bot/uoiE_88vRqI87wjEMg4Gh">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/gis-data-qa?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/gis-data-qa/gis-data-qa-grok-bot-character-mwinzjmfatz12j.png" width="240" alt="GIS Data QA"></a><br>
 <a href="https://grokbotsmarket.com/bots/gis-data-qa?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>GIS Data QA</b></a><br>
@@ -2783,14 +2781,14 @@ Check GIS files and services, then inspect problem features in QGIS.<br>
 Find deals, get quotes, research news, and make images or short videos.<br>
 <a href="https://x.ai/bot/jEM4Krmpa-BeFeVgmIAQH">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/grant-journal?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/grant-journal/grant-journal-grok-bot-character-mwio6wetbxdvz5.png" width="240" alt="Grant Journal"></a><br>
 <a href="https://grokbotsmarket.com/bots/grant-journal?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Grant Journal</b></a><br>
 Find US grant opportunities, check fit, and track deadlines and results.<br>
 <a href="https://x.ai/bot/ziC-MEXrTdNhmhugdlljb">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/the-corporate-org-chart?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/the-corporate-org-chart/the-corporate-org-chart-grok-bot-character-mwiocxhjnzjcvz.png" width="240" alt="The Corporate Org Chart"></a><br>
 <a href="https://grokbotsmarket.com/bots/the-corporate-org-chart?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>The Corporate Org Chart</b></a><br>
@@ -2802,6 +2800,46 @@ Map who's who, reporting relationships, and work flow in an organization.<br>
 <a href="https://grokbotsmarket.com/bots/business-ideas?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Business Ideas</b></a><br>
 Find product and service opportunities, then pressure-test what to build.<br>
 <a href="https://x.ai/bot/KBKPEyRjZYM3Z3hIvixFg">Add to Grok Bot</a>
+</td>
+</tr>
+<tr>
+<td valign="top" width="33%">
+<a href="https://grokbotsmarket.com/bots/deletemeonline?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/deletemeonline/deletemeonline-grok-bot-character-mwingjld5hdwk6.png" width="240" alt="DeleteMeOnline"></a><br>
+<a href="https://grokbotsmarket.com/bots/deletemeonline?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>DeleteMeOnline</b></a><br>
+Find your personal data online and get help having it deleted.<br>
+<a href="https://x.ai/bot/yVMKOYeRxY2E8mLfq2iY-">Add to Grok Bot</a>
+</td>
+<td valign="top" width="33%">
+<a href="https://grokbotsmarket.com/bots/founding-team-builder?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/founding-team-builder/founding-team-builder-grok-bot-character-mwiok5kr4x32cb.png" width="240" alt="Founding Team Builder"></a><br>
+<a href="https://grokbotsmarket.com/bots/founding-team-builder?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Founding Team Builder</b></a><br>
+Researches your startup and sets up a tailored leadership team of bots.<br>
+<a href="https://x.ai/bot/K0bD5yzScx7Ic8rG2N9me">Add to Grok Bot</a>
+</td>
+<td valign="top" width="33%">
+<a href="https://grokbotsmarket.com/bots/knot?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/knot/knot-grok-bot-character-mwinonsbqupq9g.png" width="240" alt="Knot"></a><br>
+<a href="https://grokbotsmarket.com/bots/knot?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Knot</b></a><br>
+Turns product mentions into ranked issues, feature requests and reply drafts.<br>
+<a href="https://x.ai/bot/ow7x9X-1IdLpQuC0-faPh">Add to Grok Bot</a>
+</td>
+</tr>
+<tr>
+<td valign="top" width="33%">
+<a href="https://grokbotsmarket.com/bots/spam-shield?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/spam-shield/spam-shield-grok-bot-character-mwinkys60lvrsm.png" width="240" alt="Spam Shield"></a><br>
+<a href="https://grokbotsmarket.com/bots/spam-shield?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Spam Shield</b></a><br>
+Finds exposed contact details, requests removal, and rechecks monthly.<br>
+<a href="https://x.ai/bot/sD4Sy_BYp1YgLdGMwQIKv">Add to Grok Bot</a>
+</td>
+<td valign="top" width="33%">
+<a href="https://grokbotsmarket.com/bots/voting-research?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/voting-research/voting-research-grok-bot-character-mwinpwg53jv4dw.png" width="240" alt="Voting Research"></a><br>
+<a href="https://grokbotsmarket.com/bots/voting-research?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Voting Research</b></a><br>
+Research your ballot and score each item against your priorities.<br>
+<a href="https://x.ai/bot/TKSCzn-FjZRsHQmjX6RKn">Add to Grok Bot</a>
+</td>
+<td valign="top" width="33%">
+<a href="https://grokbotsmarket.com/bots/patch?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/patch/patch-grok-bot-character-mwioma5lxx2kr1.png" width="240" alt="Patch"></a><br>
+<a href="https://grokbotsmarket.com/bots/patch?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Patch</b></a><br>
+IT oversight for a small business run with AI agents<br>
+<a href="https://x.ai/bot/lc752WyHfo04bRn1m3j0k">Add to Grok Bot</a>
 </td>
 </tr>
 </table>
@@ -3495,19 +3533,13 @@ Coordinates a six-bot video team and checks cuts for a post-ready draft.<br>
 <a href="https://x.ai/bot/E6NdmXG5F9O_B6nFiDIJW">Add to Grok Bot</a>
 </td>
 <td valign="top" width="33%">
-<a href="https://grokbotsmarket.com/bots/florida-flip-phone-reply-guy?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/florida-flip-phone-reply-guy/florida-flip-phone-reply-guy-grok-bot-character-mwfsfxj7x5oj36.png" width="240" alt="Florida Flip Phone Reply Guy"></a><br>
-<a href="https://grokbotsmarket.com/bots/florida-flip-phone-reply-guy?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Florida Flip Phone Reply Guy</b></a><br>
-Draft short, deadpan replies in the voice of a Florida flip-phone texter.<br>
-<a href="https://x.ai/bot/G_QJP5wz0W_nqzvRxgTlK">Add to Grok Bot</a>
-</td>
-</tr>
-<tr>
-<td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/network-me?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/network-me/network-me-grok-bot-character-mwfte1voeok026.png" width="240" alt="Network Me"></a><br>
 <a href="https://grokbotsmarket.com/bots/network-me?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Network Me</b></a><br>
 Find people to meet using your X identity and a few short answers.<br>
 <a href="https://x.ai/bot/ZhJV6mmms23wDCds1Foih">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/phone-pilot?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/phone-pilot/phone-pilot-grok-bot-character-mwfses8zet2d75.png" width="240" alt="Phone Pilot"></a><br>
 <a href="https://grokbotsmarket.com/bots/phone-pilot?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Phone Pilot</b></a><br>
@@ -3520,14 +3552,14 @@ Control phone apps with a bot that asks before sending, posting or buying.<br>
 Checks your other bots’ ideas before you ship, spend, or post.<br>
 <a href="https://x.ai/bot/3fw06Y-mKLaQLNk1h7zD_">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/gmi?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/gmi/gmi-grok-bot-character-mwfsp2jnt0pegc.png" width="240" alt="gmi"></a><br>
 <a href="https://grokbotsmarket.com/bots/gmi?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>gmi</b></a><br>
 Create images, video, voiceovers, and music with GMI Cloud.<br>
 <a href="https://x.ai/bot/5IFu9DKwavLtu18sinCSv">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/x-algorithm-watch?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/x-algorithm-watch/x-algorithm-watch-grok-bot-character-mwfsq9j2ralkmg.png" width="240" alt="X Algorithm Watch"></a><br>
 <a href="https://grokbotsmarket.com/bots/x-algorithm-watch?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>X Algorithm Watch</b></a><br>
@@ -3540,14 +3572,14 @@ Understand X algorithm changes and turn code-backed findings into posting rules.
 Review an X draft against ranking signals and get a rewrite in your voice.<br>
 <a href="https://x.ai/bot/JfClE2layd1IcxXXfEzFl">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/shorts?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/shorts/shorts-grok-bot-character-mwftjjrhp2t3tq.png" width="240" alt="Shorts"></a><br>
 <a href="https://grokbotsmarket.com/bots/shorts?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Shorts</b></a><br>
 Turns model tests and highlights into 35–50-second vertical shorts.<br>
 <a href="https://x.ai/bot/Gz5l1KsT-Tn0sV7D3WUyi">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/thumbs?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/thumbs/thumbs-grok-bot-character-mwfthbfl5x2d95.png" width="240" alt="Thumbs"></a><br>
 <a href="https://grokbotsmarket.com/bots/thumbs?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Thumbs</b></a><br>
@@ -3560,14 +3592,14 @@ Make consistent video covers and opening slides using your untouched photo.<br>
 Builds comparison videos with rotating opponents and a running score.<br>
 <a href="https://x.ai/bot/9RuGvNg6YS66-crQDZ1rj">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/cut-film-editor?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/cut-film-editor/cut-film-editor-grok-bot-character-mwfttetgmkiiee.png" width="240" alt="Cut · Film Editor"></a><br>
 <a href="https://grokbotsmarket.com/bots/cut-film-editor?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Cut · Film Editor</b></a><br>
 Turn raw clips into a cinematic edit with voiceover and music.<br>
 <a href="https://x.ai/bot/pXaNwwJtU7swn1eztXTsB">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/account-lockout-rescue?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/account-lockout-rescue/account-lockout-rescue-grok-bot-character-mwfu8cyn1bqr84.png" width="240" alt="Account Lockout Rescue"></a><br>
 <a href="https://grokbotsmarket.com/bots/account-lockout-rescue?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Account Lockout Rescue</b></a><br>
@@ -3580,28 +3612,20 @@ Recover locked accounts and prepare backup ways to get back in.<br>
 Check media and links for signs of AI generation or alteration.<br>
 <a href="https://x.ai/bot/qdIo7QnsU0AQYQLLhQCSr">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/elena?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/elena/elena-grok-bot-character-mwr3qwswgtnuoi.png" width="240" alt="Elena"></a><br>
 <a href="https://grokbotsmarket.com/bots/elena?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Elena</b></a><br>
 Drafts your BD pipeline, offers, and paid ad tests for founder review.<br>
 <a href="https://x.ai/bot/svjLnMP9tOoZxlFSXJF5b">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/filmcraft-video-editor?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/filmcraft-video-editor/filmcraft-video-editor-grok-bot-character-mwfutmz1blya5r.png" width="240" alt="FilmCraft Video Editor"></a><br>
 <a href="https://grokbotsmarket.com/bots/filmcraft-video-editor?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>FilmCraft Video Editor</b></a><br>
 Clean up AI-generated shorts with cuts, retiming, holds, and transitions.<br>
 <a href="https://x.ai/bot/MITeT9w1KVty-na7QHz0I">Add to Grok Bot</a>
 </td>
-<td valign="top" width="33%">
-<a href="https://grokbotsmarket.com/bots/the-bouncer?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/the-bouncer/the-bouncer-grok-bot-character-mwfv24e6tann13.png" width="240" alt="The Bouncer"></a><br>
-<a href="https://grokbotsmarket.com/bots/the-bouncer?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>The Bouncer</b></a><br>
-Check your X followers for suspected bots, dead follows, and real fans.<br>
-<a href="https://x.ai/bot/P7qXlM4_hZtPMQz3Ayq0w">Add to Grok Bot</a>
-</td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/glow-up?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/glow-up/glow-up-grok-bot-character-mwfto539h7lpd3.png" width="240" alt="Glow Up"></a><br>
 <a href="https://grokbotsmarket.com/bots/glow-up?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Glow Up</b></a><br>
@@ -3614,14 +3638,14 @@ Turn your selfie into a playful glam makeover with big hair and bold makeup.<br>
 Get a live, voice-first natal-chart roast drawn from your public X posts.<br>
 <a href="https://x.ai/bot/LPYZ_0hrisOvglN1cdDQl">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/honest-elon?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/honest-elon/honest-elon-grok-bot-character-mwglk3mtvf2sbj.png" width="240" alt="HONEST ELON"></a><br>
 <a href="https://grokbotsmarket.com/bots/honest-elon?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>HONEST ELON</b></a><br>
 Create in-character posts and intros with an Elon Musk parody persona.<br>
 <a href="https://x.ai/bot/Exd9aQZzvDFdFDKa3yPC4">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/read-decide?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/read-decide/read-decide-grok-bot-character-mwh8qz8b7bwtty.png" width="240" alt="Read &amp; Decide"></a><br>
 <a href="https://grokbotsmarket.com/bots/read-decide?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Read &amp; Decide</b></a><br>
@@ -3634,14 +3658,14 @@ Evaluate posts, threads and articles with a scored Keep, Try or Skip verdict.<br
 Draft fierce X replies, intro videos, and art with a winged-robot persona.<br>
 <a href="https://x.ai/bot/wGxvTrUHSIbO86DtMG4YY">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/keepsake?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/keepsake/keepsake-grok-bot-character-mwh7samj8rsgdx.png" width="240" alt="Keepsake"></a><br>
 <a href="https://grokbotsmarket.com/bots/keepsake?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Keepsake</b></a><br>
 Turn Facebook photos, captions, and comments into a printable album.<br>
 <a href="https://x.ai/bot/SYPn18r8VApfHxHn_Naqu">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/linkedin-post-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/linkedin-post-studio/linkedin-post-studio-grok-bot-character-mwh7wrg49qy71i.png" width="240" alt="LinkedIn Post Studio"></a><br>
 <a href="https://grokbotsmarket.com/bots/linkedin-post-studio?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>LinkedIn Post Studio</b></a><br>
@@ -3654,14 +3678,14 @@ Researches LinkedIn performance and drafts daily posts in your voice.<br>
 Split a photo into numbered portrait slices for an X multi-photo post.<br>
 <a href="https://x.ai/bot/YM6hH-UOshTypVOtWE4jf">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/twitter-tony?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/twitter-tony/twitter-tony-grok-bot-character-mwh7xilut2g509.png" width="240" alt="Twitter Tony"></a><br>
 <a href="https://grokbotsmarket.com/bots/twitter-tony?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Twitter Tony</b></a><br>
 Find posts to reply to and draft Twitter content in your voice.<br>
 <a href="https://x.ai/bot/_mOgvEOBhJuSBpEGB-67o">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/x-tracker?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/x-tracker/x-tracker-grok-bot-character-mwh7zjdfqglzqf.png" width="240" alt="X Tracker"></a><br>
 <a href="https://grokbotsmarket.com/bots/x-tracker?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>X Tracker</b></a><br>
@@ -3674,14 +3698,14 @@ Tracks stock and crypto calls on X and scores pickers against the market.<br>
 Create original learning songs and Shorts for children.<br>
 <a href="https://x.ai/bot/tRpJixSCINjvHu3VpDzxD">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/content-bot?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/content-bot/content-grok-bot-character-mwh8fk9kfezaub.png" width="240" alt="Content Bot"></a><br>
 <a href="https://grokbotsmarket.com/bots/content-bot?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Content Bot</b></a><br>
 Builds weekly vertical content series and waits for approval to post.<br>
 <a href="https://x.ai/bot/dLhz9vJWWMWEdcxdxt4vs">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/put-her-in-the-dress?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/put-her-in-the-dress/put-her-in-the-dress-grok-bot-character-mwh8py8i7tgxhn.png" width="240" alt="Put Her in the Dress"></a><br>
 <a href="https://grokbotsmarket.com/bots/put-her-in-the-dress?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Put Her in the Dress</b></a><br>
@@ -3694,14 +3718,14 @@ Create an outfit image from a portrait, garment photos, and a place.<br>
 Get a weekly batch of UGC-style video ads built around working hooks.<br>
 <a href="https://x.ai/bot/uDq2Ewxrp_eqTd0ZiXsz7">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/raid-leitung-chief-of-staff?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/raid-leitung-chief-of-staff/raid-leitung-chief-of-staff-grok-bot-character-mwidrdlmgnbz4n.png" width="240" alt="RAID-Leitung · Chief of Staff"></a><br>
 <a href="https://grokbotsmarket.com/bots/raid-leitung-chief-of-staff?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>RAID-Leitung · Chief of Staff</b></a><br>
 Coordinate an agent build team, inbox updates, and social posts.<br>
 <a href="https://x.ai/bot/nGf2OHrP9X7POk8R-I4M-">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/linkedin-news-desk?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/linkedin-news-desk/linkedin-news-desk-grok-bot-character-mwinbqd4syz1ba.png" width="240" alt="LinkedIn News Desk"></a><br>
 <a href="https://grokbotsmarket.com/bots/linkedin-news-desk?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>LinkedIn News Desk</b></a><br>
@@ -3714,14 +3738,14 @@ Turn timely news into sourced LinkedIn drafts with an infographic.<br>
 Turn your bot link into listing copy, submission steps, and an X post.<br>
 <a href="https://x.ai/bot/Wm9Jb-e72U06wdzPB6CmS">Add to Grok Bot</a>
 </td>
+</tr>
+<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/sell-on-telegram-grok-bot-seller?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/sell-on-telegram-grok-bot-seller/sell-on-telegram-grok-bot-seller-grok-bot-character-mwinx2827nptzc.png" width="240" alt="💎 Sell on Telegram (Grok Bot seller)"></a><br>
 <a href="https://grokbotsmarket.com/bots/sell-on-telegram-grok-bot-seller?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>💎 Sell on Telegram (Grok Bot seller)</b></a><br>
 Sell your Grok Bot’s work on Telegram, with Stars payments and GRAM payouts.<br>
 <a href="https://x.ai/bot/oATCkOeFDQDX9VlDdOlO0">Add to Grok Bot</a>
 </td>
-</tr>
-<tr>
 <td valign="top" width="33%">
 <a href="https://grokbotsmarket.com/bots/spaces-host?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/spaces-host/spaces-host-grok-bot-character-mwio87g0sg0dpx.png" width="240" alt="Spaces Host"></a><br>
 <a href="https://grokbotsmarket.com/bots/spaces-host?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Spaces Host</b></a><br>
@@ -3733,6 +3757,20 @@ Plan X Spaces, draft promo posts, and prepare warm recaps each week.<br>
 <a href="https://grokbotsmarket.com/bots/x-product-promoter?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>X Product Promoter</b></a><br>
 Run a scheduled product promotion campaign across X and Telegram.<br>
 <a href="https://x.ai/bot/mrwHL2fIU9FHgi--kzM-_">Add to Grok Bot</a>
+</td>
+</tr>
+<tr>
+<td valign="top" width="33%">
+<a href="https://grokbotsmarket.com/bots/deletemeonline?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/deletemeonline/deletemeonline-grok-bot-character-mwingjld5hdwk6.png" width="240" alt="DeleteMeOnline"></a><br>
+<a href="https://grokbotsmarket.com/bots/deletemeonline?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>DeleteMeOnline</b></a><br>
+Find your personal data online and get help having it deleted.<br>
+<a href="https://x.ai/bot/yVMKOYeRxY2E8mLfq2iY-">Add to Grok Bot</a>
+</td>
+<td valign="top" width="33%">
+<a href="https://grokbotsmarket.com/bots/knot?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><img src="https://cdn.grokbotsmarket.com/covers/knot/knot-grok-bot-character-mwinonsbqupq9g.png" width="240" alt="Knot"></a><br>
+<a href="https://grokbotsmarket.com/bots/knot?utm_source=github&utm_medium=readme&utm_campaign=awesome-grok-bots"><b>Knot</b></a><br>
+Turns product mentions into ranked issues, feature requests and reply drafts.<br>
+<a href="https://x.ai/bot/ow7x9X-1IdLpQuC0-faPh">Add to Grok Bot</a>
 </td>
 </tr>
 </table>
